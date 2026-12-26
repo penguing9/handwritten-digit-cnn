@@ -1,0 +1,99 @@
+{
+  "n_samples": 10000,
+  "accuracy": 0.1092,
+  "test_loss": 2.3044773021697997,
+  "macro_f1": 0.04257900177696032,
+  "top2_accuracy": 0.1931,
+  "n_errors": 8908,
+  "per_class": {
+    "0": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 980.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1135.0
+    },
+    "2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1032.0
+    },
+    "3": {
+      "precision": 0.20042872454448016,
+      "recall": 0.5554455445544555,
+      "f1-score": 0.294565502756629,
+      "support": 1010.0
+    },
+    "4": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 982.0
+    },
+    "5": {
+      "precision": 0.07373975836689349,
+      "recall": 0.5952914798206278,
+      "f1-score": 0.13122451501297416,
+      "support": 892.0
+    },
+    "6": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 958.0
+    },
+    "7": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1028.0
+    },
+    "8": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 974.0
+    },
+    "9": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1009.0
+    },
+    "accuracy": 0.1092,
+    "macro avg": {
+      "precision": 0.027416848291137365,
+      "recall": 0.11507370243750832,
+      "f1-score": 0.04257900177696032,
+      "support": 10000.0
+    },
+    "weighted avg": {
+      "precision": 0.02682088762531939,
+      "recall": 0.1092,
+      "f1-score": 0.04145634251757683,
+      "support": 10000.0
+    }
+  },
+  "reject": {
+    "coverage_at_0.9": 0.0,
+    "accuracy_at_0.9": NaN
+  },
+  "top_confusions": {
+    "1->5": 1028,
+    "4->5": 940,
+    "9->5": 883,
+    "7->5": 856,
+    "6->5": 784,
+    "0->5": 677,
+    "8->5": 530,
+    "2->5": 523,
+    "2->3": 509,
+    "3->5": 449
+  }
+}
