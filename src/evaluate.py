@@ -137,6 +137,17 @@ def evaluate(model, loader, out_dir="artifacts", device="cpu", raw=None):
     })
     df.to_csv(f"{out_dir}/misclassified.csv", index=False)
     pairs = (df["true"].astype(str) + "->" + df["pred"].astype(str)).value_counts()
+    if len(pairs) > 0:
+        fig, ax = plt.subplots(figsize=(6, 4))
+        pairs.head(10).plot.barh(ax=ax, color="steelblue")
+        ax.invert_yaxis()
+        ax.set_xlabel("error count")
+        ax.set_ylabel("true -> predicted")
+        ax.set_title("Top-10 confusion pairs")
+        plt.tight_layout()
+        plt.savefig(f"{out_dir}/error_pairs.png", dpi=180)
+        plt.close(fig)
+
     pairs.head(10).to_csv(f"{out_dir}/top_confusions.csv", header=["count"])
     pd.DataFrame(rep).T.to_csv(f"{out_dir}/per_class.csv")
 
